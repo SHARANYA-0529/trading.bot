@@ -1,0 +1,4 @@
+2026-03-14 11:04:48,510 - INFO - Order executed: {'orderId': 78285, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'status': 'FILLED', 'price': 'Market Price', 'timestamp': 1773466488.5109682}
+2026-03-14 11:05:02,353 - INFO - Order executed: {'orderId': 56952, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 60000.0, 'status': 'OPEN', 'timestamp': 1773466502.353965}
+2026-03-14 11:23:30,273 - INFO - Order executed successfully: {'orderId': 36800, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'status': 'FILLED', 'price': 'Market Price', 'timestamp': 1773467610.2722182}
+2026-03-14 11:23:40,932 - INFO - Order executed successfully: {'orderId': 50594, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 60000.0, 'status': 'OPEN', 'timestamp': 1773467620.9312828}
